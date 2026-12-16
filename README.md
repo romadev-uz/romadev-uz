@@ -1,16 +1,15 @@
-## Hi there 👋
+![Rafael — JavaScript, Node.js and MongoDB](./assets/header.svg)
 
-<!--
-**romadev-uz/romadev-uz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer from Margilan, Uzbekistan. I build web apps with
+JavaScript and Node.js, and I'm currently learning Python.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Reja](https://github.com/romadev-uz/reja)** — A task manager where
+users can add, edit and delete tasks. I used Express for the routes,
+MongoDB to store tasks, and EJS to render the interface.
+
+## What I'm learning
+
+[My practice repo](https://github.com/romadev-uz/practice) — Python
+classes, special methods and JavaScript exercises.
