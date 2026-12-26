@@ -2,7 +2,7 @@
 
 # Hi, I'm Rafael
 
-**Middle Full-Stack Developer & Aspiring AI Engineer**  
+**Full-Stack Developer & Aspiring AI Engineer**  
 Building scalable web apps from **Margilan, Uzbekistan**
 
 [![Open to Work](https://img.shields.io/badge/Open_to_Work-Full--Stack-22c55e?style=flat-square)](https://github.com/romadev-uz)
