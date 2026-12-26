@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
   <img src="./assets/header.svg" width="100%" alt="Rafael" />
 
@@ -44,4 +44,3 @@ Python and JavaScript exercises, including OOP concepts and programming fundamen
     <img src="https://img.shields.io/badge/GitHub-romadev--uz-181717?style=flat&logo=github&logoColor=white" />
   </a>
 </div>
-```
