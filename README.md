@@ -5,7 +5,6 @@
 **Full-Stack Developer & Aspiring AI Engineer**  
 Building scalable web apps from **Margilan, Uzbekistan**
 
-[![Open to Work](https://img.shields.io/badge/Open_to_Work-Full--Stack-22c55e?style=flat-square)](https://github.com/romadev-uz)
 [![Location](https://img.shields.io/badge/Location-Margilan%2C%20Uzbekistan-3b82f6?style=flat-square)](https://github.com/romadev-uz)
 [![Focus](https://img.shields.io/badge/Focus-AI_Engineering-8b5cf6?style=flat-square)](https://github.com/romadev-uz)
 
