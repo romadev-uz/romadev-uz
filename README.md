@@ -1,64 +1,69 @@
 <div align="center">
+  <img src="./assets/header.svg" alt="Rafael — Developer" width="100%" />
 
-# Hi, I'm Rafael
+  <h1>Hey, I'm Rafael 👋</h1>
 
-**Full-Stack Developer & Aspiring AI Engineer**  
-Building scalable web apps from **Margilan, Uzbekistan**
+  <p>
+    <strong>JavaScript Developer</strong> · Node.js · Python
+  </p>
 
-[![Location](https://img.shields.io/badge/Location-Margilan%2C%20Uzbekistan-3b82f6?style=flat-square)](https://github.com/romadev-uz)
-[![Focus](https://img.shields.io/badge/Focus-AI_Engineering-8b5cf6?style=flat-square)](https://github.com/romadev-uz)
-
+  <p>
+    Building web applications, exploring backend engineering,
+    and turning ideas into working products.
+  </p>
 </div>
 
 ---
 
-### About Me
+## About Me
 
-- Full-Stack developer working primarily with **React, TypeScript, Node.js, Express.js, and MongoDB**.
-- Actively expanding into **Python** and **AI Engineering**.
-- Focused on clean backend architecture, practical problem solving, and daily algorithmic practice on **LeetCode** and **Codewars**.
-- Languages: **Uzbek** (native) · **Russian** · **English** (B2)
+I'm a developer based in Margilan, Uzbekistan.
+
+I enjoy building web applications, solving problems, and exploring
+how things work behind the scenes. My main focus is JavaScript
+and backend development, while I'm continuously expanding
+my knowledge of Python.
+
+- 💻 Primarily working with JavaScript and Node.js.
+- ⚙️ Interested in backend development and software architecture.
+- 🐍 Currently exploring Python and object-oriented programming.
+- 🚀 Always building, learning, and improving.
+
+## Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+## Selected Projects
+
+### [Reja](https://github.com/romadev-uz/reja)
+A task management application built with Express, MongoDB, and EJS.
+Users can create, update, and manage their tasks through a web interface.
+
+### [Python Practice](https://github.com/romadev-uz/practice)
+A collection of programming exercises covering Python fundamentals,
+object-oriented programming, classes, special methods, and JavaScript.
+
+## Currently Exploring
+
+- Python and object-oriented programming.
+- Backend architecture and application design.
+- Writing cleaner, more maintainable code.
 
 ---
-
-### Tech Stack
-
-**Languages**  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Frontend**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
-![EJS](https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge)
-
-**Backend & Database**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Tools**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-### Featured Repositories
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**Reja**](https://github.com/romadev-uz/reja) | Task & goal manager with full CRUD workflow (add, edit, delete), server-rendered UI, and database persistence. | `Node.js` `Express.js` `MongoDB` `EJS` `Bootstrap` |
-| [**Practice**](https://github.com/romadev-uz/practice) | Ongoing lab for Python OOP (classes, special methods), JavaScript logic, and algorithmic exercises. | `Python` `JavaScript` |
-
----
-
-### GitHub Overview
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=romadev-uz&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="Rafael's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=romadev-uz&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <p>
+    <i>Learn by building. Improve by creating.</i>
+  </p>
+
+  <a href="https://github.com/romadev-uz">
+    <img src="https://img.shields.io/badge/GitHub-romadev--uz-181717?style=for-the-badge&logo=github" />
+  </a>
 </div>
